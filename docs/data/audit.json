@@ -1,0 +1,33 @@
+{
+  "invalidVehicleRates": 40,
+  "joinedTracts": 82646,
+  "defaultTracts": 77137,
+  "excludedDefault": 5509,
+  "states": 50,
+  "groupMeans": [
+    {
+      "lowIncome": 0,
+      "lowAccess": 0,
+      "n": 35318,
+      "diabetes": 10.984786794269212
+    },
+    {
+      "lowIncome": 0,
+      "lowAccess": 1,
+      "n": 10707,
+      "diabetes": 10.575333893714394
+    },
+    {
+      "lowIncome": 1,
+      "lowAccess": 0,
+      "n": 28901,
+      "diabetes": 14.953818206982456
+    },
+    {
+      "lowIncome": 1,
+      "lowAccess": 1,
+      "n": 2211,
+      "diabetes": 14.152781546811397
+    }
+  ]
+}
